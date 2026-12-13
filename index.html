@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ტყემლის წყალდიდობა — იუმორისტული ამბავი</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">🍒 ტყემლის ქრონიკები</a>
+  <button class="edit-btn" id="openProfile">✏️ პროფილის შეცვლა</button>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="tag">გამოგონილი იუმორისტული ისტორია</div>
+    <h1>ტყემლის წყალდიდობა</h1>
+    <p class="subtitle">ერთი უცნაური იდეა, ერთი წყლის მილი და ძალიან ბევრი ტყემალი…</p>
+    <div class="profile-card">
+      <img id="profilePhoto" src="https://images.unsplash.com/photo-1599059813005-11265ba4b4ce?auto=format&fit=crop&w=240&q=80" alt="პროფილის ფოტო">
+      <div>
+        <h2 id="profileName">ეკა დავითაშვილი</h2>
+        <p id="profileBio">ტყემლის ამბის მთავარი პერსონაჟი ამ გამოგონილ ისტორიაში.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="story">
+    <div class="story-head">
+      <span>📖 ამბავი</span><span class="fiction">100% გამოგონილი</span>
+    </div>
+    <h2>როგორ დაიწყო ყველაფერი?</h2>
+    <p>ერთ მშვენიერ დღეს, ამ გამოგონილი ამბის პერსონაჟმა გადაწყვიტა, რომ ტყემლები არ უნდა გადაეყარა. ბანკების გადაგდებაც დაენანა და მოიფიქრა, რომ წყლის მილს ტყემლებით გაავსებდა.</p>
+    <p>მაგრამ გეგმას ერთი პატარა დეტალი გამორჩა: მილში წყალი ისევ მოდიოდა! ცოტა ხანში წყალი გადმოვიდა და სახლი ტყემლიანი წყლით დაიტბორა.</p>
+    <p>პერსონაჟი პანიკაში ჩავარდა, აიღო საწმენდი ნივთები და ატყემლებულოი სახლის წმენდას შეუდგა. ასე დაიწყო ყველაზე წებოვანი დასუფთავების ოპერაცია ისტორიაში.</p>
+    <div class="quote">„ტყემალი გადასაყრელად მეცოდებოდა… ახლა კი მთელი სახლი ტყემლის სუნითაა!“</div>
+    <p class="note">შენიშვნა: ეს გვერდი შექმნილია ხუმრობისა და გასართობად. აღწერილი ამბავი გამოგონილია და არ წარმოადგენს რეალურ ფაქტს ან მტკიცებას რომელიმე პიროვნებაზე.</p>
+  </section>
+
+  <section class="fun-facts">
+    <h2>ოპერაცია: სახლის გადარჩენა</h2>
+    <div class="tiles">
+      <div class="tile"><b>🍒</b><strong>ტყემალი</strong><span>მთავარი მიზეზი</span></div>
+      <div class="tile"><b>💧</b><strong>წყალი</strong><span>მოულოდნელი სტუმარი</span></div>
+      <div class="tile"><b>🧽</b><strong>ღრუბელი</strong><span>სამაშველო აღჭურვილობა</span></div>
+    </div>
+  </section>
+</main>
+
+<footer>© ტყემლის ქრონიკები · გამოგონილი იუმორისტული გვერდი</footer>
+
+<div class="modal hidden" id="profileModal">
+  <div class="modal-box">
+    <button class="close" id="closeProfile" aria-label="დახურვა">×</button>
+    <h2>პროფილის შეცვლა</h2>
+    <label>სახელი
+      <input id="nameInput" maxlength="50" value="ეკა დავითაშვილი">
+    </label>
+    <label>აღწერა
+      <textarea id="bioInput" rows="3" maxlength="180">ტყემლის ამბის მთავარი პერსონაჟი ამ გამოგონილ ისტორიაში.</textarea>
+    </label>
+    <label>პროფილის ფოტოს ბმული
+      <input id="photoInput" type="url" placeholder="https://...">
+    </label>
+    <label class="upload-label">ან ატვირთე ფოტო
+      <input id="photoUpload" type="file" accept="image/*">
+    </label>
+    <div class="modal-actions">
+      <button class="cancel" id="cancelProfile">გაუქმება</button>
+      <button class="save" id="saveProfile">შენახვა</button>
+    </div>
+    <p class="small">ცვლილებები ამავე ბრაუზერში შეინახება.</p>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
